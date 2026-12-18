@@ -1,0 +1,83 @@
+# Text & code files (preserve native line endings for C#/shaders to match Core CRLF on Windows)
+*.cs diff=csharp text
+*.cginc text
+*.shader text
+*.hlsl text
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.svg text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.ps1 text eol=crlf
+
+# Unity YAML assets
+*.mat merge=unityyamlmerge eol=lf
+*.anim merge=unityyamlmerge eol=lf
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.physicsMaterial2D merge=unityyamlmerge eol=lf
+*.physicsMaterial merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.meta merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+*.overrideController merge=unityyamlmerge eol=lf
+*.mask merge=unityyamlmerge eol=lf
+*.mixer merge=unityyamlmerge eol=lf
+*.playable merge=unityyamlmerge eol=lf
+*.preset merge=unityyamlmerge eol=lf
+*.renderTexture merge=unityyamlmerge eol=lf
+*.spriteatlas merge=unityyamlmerge eol=lf
+*.terrainlayer merge=unityyamlmerge eol=lf
+*.lighting merge=unityyamlmerge eol=lf
+*.shadergraph merge=unityyamlmerge eol=lf
+*.shadersubgraph merge=unityyamlmerge eol=lf
+
+# Binary assets (no Git LFS required for the RAUM Creator Kit template)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.tga binary
+*.psd binary
+*.exr binary
+*.hdr binary
+*.cubemap binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.aif binary
+*.aiff binary
+*.mp4 binary
+*.mov binary
+*.fbx binary
+*.FBX binary
+*.obj binary
+*.glb binary
+*.gltf binary
+*.blend binary
+*.dae binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.gz binary
+*.unitypackage binary
+*.assetbundle binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.a binary
+*.exe binary
+*.bin binary
+*.dat binary
+*.mesh binary

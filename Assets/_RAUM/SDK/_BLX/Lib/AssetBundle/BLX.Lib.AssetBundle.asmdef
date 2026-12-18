@@ -1,0 +1,17 @@
+{
+    "name": "BLX.Lib.AssetBundle",
+    "references": [
+        "GUID:5c1ff9bd975acec488150743d53a93ca",
+        "GUID:58f94fcf7dc6e354490eccdb5db64095",
+        "GUID:3e35a9a7754f10041a43e6bb196d097f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

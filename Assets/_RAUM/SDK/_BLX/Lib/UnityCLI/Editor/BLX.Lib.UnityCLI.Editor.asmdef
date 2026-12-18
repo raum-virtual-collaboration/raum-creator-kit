@@ -1,0 +1,17 @@
+{
+    "name": "BLX.Lib.UnityCLI.Editor",
+    "references": [
+        "GUID:3e35a9a7754f10041a43e6bb196d097f"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

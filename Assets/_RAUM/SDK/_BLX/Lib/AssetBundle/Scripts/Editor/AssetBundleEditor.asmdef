@@ -1,0 +1,17 @@
+{
+    "name": "AssetBundleEditor",
+    "references": [
+        "GUID:5634b6ef2cb12ce4bb3b9531df54bca2"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
